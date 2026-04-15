@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toys</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Rubik Font -->
+   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Rubik';
+    }
+
+    @keyframes scroll-right-to-left {
+      0% {
+        transform: translateX(100%);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    .animate-scroll {
+      animation: scroll-right-to-left 20s linear infinite;
+      white-space: nowrap;
+    }
+    @keyframes scroll-rtl {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .animate-scroll {
+      animation: scroll-rtl 10s linear infinite;
+    }
+        
+  </style>
+</head>
+
+  <!-- Scrolling Bar -->
+
+  <div class="overflow-hidden bg-purple-800 text-white p-3">
+    <div class="flex whitespace-nowrap animate-scroll text-md font-semibold ">
+        <span class="mx-16"> Play More.Pay.Less:Perfect Time to Grab Your Discount Today</span>
+        <span class="mx-16"> Toy Bonaza:Upto 30% Off on Outdoor Toys</span>
+        <span class="mx-16"> Unlock Joy: Enjoy 20% Off Your first Order</span>
+<!-- repeat -->
+        <span class="mx-16"> Play More.Pay.Less:Perfect Time to Grab Your Discount Today</span>
+        <span class="mx-16"> Toy Bonaza:Upto 30% Off on Outdoor Toys</span>
+        <span class="mx-16"> Unlock Joy: Enjoy 20% Off Your first Order</span>
+    </div>
+  </div>
+</div>
+<!-- Sticky Top Header -->
+
+<div class="bg-rose-500 text-white text-xs md:text-sm px-4 py-2 flex flex-col md:flex-row justify-between items-center gap-2">
+
+    <!-- Left Text -->
+  <div class="font-semibold font-Rubik">
+     Buying in Bulk?... Click Here
+  </div>
+
+  <!-- Right Text-->
+  <div class="flex items-center gap-6 text-sm font-medium ">
+
+    <span>Delivery Information</span>
+    <span>Track My Order</span>
+    <span>FAQs</span>
+
+    <!-- Clock Image -->
+    <img src="./assets/images/timing icon.png" alt="clock" class="w-5 h-5">
+
+  </div>
+
+</div>
+<!-- Line -->
+<div class="bg-rose-500  border-t border-rose-400"></div>
+
+<!--Header-->
+<header class="bg-rose-500 px-4 py-4">
+
+  <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="./assets/images/logo.png" alt="Kplush Logo" class="h-25 w-20">
+    </div>
+
+    <!-- Search Bar -->
+    <div class="w-full md:w-1/2 relative">
+      <input type="text" placeholder="Search for toys..." class="w-120 rounded-full px-5 py-2 outline-none text-black-500">
+        <span class="absolute right-4 top-2.5 text-black-500"></span>
+    </div>
+
+    <!-- Right Section -->
+    <div class="flex items-center gap-4">
+
+      <!-- Wholesale Button -->
+      <button class="bg-white text-pink-600 font-semibold px-4 py-2 rounded-full text-sm hover:bg-gray-100">
+        WHOLESALE DEALS
+      </button>
+
+      <!-- Icons -->
+      
+      <span class="text-white text-xl cursor-pointer"><img src="./assets/images/cart icon.png" alt="Card" class="w-5 h-5">  </span>
+      <img src="./assets/images/user icon.png" alt="user" class="w-5 h-5 " >
+      
+      
+    </div>
+
+  </div>
+
+</header>
+
+<!-- Navbar  -->
+<div class="bg-rose-500 text-white text-xs md:text-sm px-4 py-2 flex justify-center gap-6 py-3 text-sm md:text-base font-semibold flex-wrap">
+
+  <a href="index.html" class="hover:underline">HOME</a>
+  <a href="categories.html" class="hover:underline">CATEGORIES</a>
+  <a href="bestseller.html" class="hover:underline">BEST SELLER</a>
+  <a href="blog.html" class="hover:underline">BLOG</a>
+
+</div>
+<!--Content Heading-->
+<section class="bg-yellow-200 py-6 md:py-8 lg:py-10">
+  
+  <h2 class="text-center text-rose-600 font-bold text-lg sm:text-xl md:text-2xl lg:text-3xl tracking-wide"> Customer Login </h2>
+
+</section>
+
+<!--Login Content-->
+
+<div class="bg-white w-full p-6 g-10 flex items-center justify-center ">
+    
+    <!-- Container -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      
+      <!-- LEFT: LOGIN -->
+      <div>
+        <label class="block text-2xl font-semibold mb-2 mx-6 mt-20">Email Address</label>
+        <input type="text" placeholder="Enter your Email Id"
+          class="w-full border border-black rounded-2xl px-4 py-2 mb-4  outline-none focus:ring-2 focus:ring-rose-300">
+
+        <label class="block text-2xl font-semibold mb-2">Password</label>
+        <input type="password" placeholder="Enter your Password"
+          class="w-full border border-black rounded-full px-4 py-2 mb-6 outline-none focus:ring-2 focus:ringrose-300">
+
+        <button
+          class="bg-rose-600 text-white px-10 py-2 rounded-xl font-semibold ">
+          Sign In
+        </button>
+      </div>
+
+      <!-- RIGHT: REGISTER -->
+      <div class="text-center  mx-20 p-10 md:text-left ">
+        <h2 class="text-3xl font-bold mb-2">Create An Account</h2>
+        <p class="text-black-700 text-xl mb-6">Sign Up for a new Account</p>
+        <a href="register.html" >
+        <button class="bg-rose-600 text-white px-10 py-2 rounded-full font-semibold ">
+          Register
+        </button></a>
+      </div>
+
+    </div>
+
+  </div>
+
+<!-- Footer -->
+
+<div class="bg-rose-600 text-white w-full mt-10 text-xs md:text-sm px-4 py-2 mr-5 flex justify-center gap-6  text-sm md:text-base flex-wrap">
+
+    <!-- Inner Content -->
+    <div class="max-w-5xl mx-10 px-4 sm:px-6 lg:px-12 py-10">
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Column 1 -->
+
+        <div class="text-center sm:text-left mx-10">
+          <img src="./assets/images/logo.png" alt="Kplush Logo" class="h-25 w-20">
+          <p class="text-white-400 text-md ">
+           We are a leading toy store<br> brings exciting goods <br>  all over the country.
+          </p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="text-center sm:text-left  mx-16">
+          <h2 class="text-lg font-semibold mb-4">NAVIGATE </h2>
+          <ul class="space-y-2 text-white text-md">
+            <li><a href="policy.html" class="hover:text-white">Privacy Policy</a></li>
+            <li><a href="terms.html" class="hover:text-white">Terms & Conditions</a></li>
+            <li><a href="order.html" class="hover:text-white">How to Order</a></li>
+            <li><a href="about.html" class="hover:text-white">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="text-center sm:text-left mx-16 ">
+          <h2 class="text-lg font-semibold mb-4">K-STUFFS</h2>
+          <p class="text-white text-md ">Reg : T2154875GST154</p>
+          <p class="text-white text-md">TIN : 120122457845</p>
+          <p class="text-white text-md">Phone : +919000091010</p>
+          <p class="text-white text-md whitespace-nowrap">Email : kstuffs@gmail.com </p>
+        </div>
+
+      </div>
+
+    <!-- Divider -->
+    <div class=" mt-8 pt-4 flex justify-center text-white text-lg">
+      <img src="./assets/images/social media links.png" alt="Kplush Logo" class="h-25 w-33" >
+      
+    </div>
+
+    <div class=" mt-4 pt-4  text-center text-white text-lg">
+      Copyrights 2022 © Kids Stuff Limited 
+    </div>
+
+  </div>
+
+</footer>
+
+</body>
+</html>

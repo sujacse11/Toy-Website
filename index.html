@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toys</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Rubik Font -->
+   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Rubik';
+    }
+
+    @keyframes scroll-right-to-left {
+      0% {
+        transform: translateX(100%);
+      }
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    .animate-scroll {
+      animation: scroll-right-to-left 20s linear infinite;
+      white-space: nowrap;
+    }
+    @keyframes scroll-rtl {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .animate-scroll {
+      animation: scroll-rtl 10s linear infinite;
+    }
+        
+  </style>
+</head>
+
+  <!-- Scrolling Bar -->
+
+  <div class="overflow-hidden bg-purple-800 text-white p-3">
+    <div class="flex whitespace-nowrap animate-scroll text-md font-semibold ">
+        <span class="mx-16"> Play More.Pay.Less:Perfect Time to Grab Your Discount Today</span>
+        <span class="mx-16"> Toy Bonaza:Upto 30% Off on Outdoor Toys</span>
+        <span class="mx-16"> Unlock Joy: Enjoy 20% Off Your first Order</span>
+<!-- repeat -->
+        <span class="mx-16"> Play More.Pay.Less:Perfect Time to Grab Your Discount Today</span>
+        <span class="mx-16"> Toy Bonaza:Upto 30% Off on Outdoor Toys</span>
+        <span class="mx-16"> Unlock Joy: Enjoy 20% Off Your first Order</span>
+    </div>
+  </div>
+</div>
+<!-- Sticky Top Header -->
+
+<div class="bg-rose-500 text-white text-xs md:text-sm px-4 py-2 flex flex-col md:flex-row justify-between items-center gap-2">
+
+    <!-- Left Text -->
+  <div class="font-semibold font-Rubik">
+     Buying in Bulk?... Click Here
+  </div>
+
+  <!-- Right Text-->
+  <div class="flex items-center gap-6 text-sm font-medium ">
+
+    <span>Delivery Information</span>
+    <span>Track My Order</span>
+    <span>FAQs</span>
+
+    <!-- Clock Image -->
+    <img src="./assets/images/timing icon.png" alt="clock" class="w-5 h-5">
+
+  </div>
+
+</div>
+<!-- Line -->
+<div class="bg-rose-500  border-t border-rose-400"></div>
+
+<!--Header-->
+<header class="bg-rose-500 px-4 py-4">
+
+  <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+
+    <!-- Logo -->
+    <div class="flex items-center">
+      <img src="./assets/images/logo.png" alt="Kplush Logo" class="h-25 w-20">
+    </div>
+
+    <!-- Search Bar -->
+    <div class="w-full md:w-1/2 relative">
+      <input type="text" placeholder="Search for toys..." class="w-120 rounded-full px-5 py-2 outline-none text-black-500">
+        <span class="absolute right-4 top-2.5 text-black-500"></span>
+    </div>
+
+    <!-- Right Section -->
+    <div class="flex items-center gap-4">
+
+      <!-- Wholesale Button -->
+      <a href="wholesale.html">
+      <button class="bg-white text-pink-600 font-semibold px-4 py-2 rounded-full text-sm hover:bg-gray-100">
+        WHOLESALE DEALS
+      </button></a>
+
+      <!-- Icons -->
+      <a href="basket.html">
+      <span class="text-white text-xl cursor-pointer"><img src="./assets/images/cart icon.png" alt="Card" class="w-5 h-5">  </span></a>
+      <a href="login.html">
+      <img src="./assets/images/user icon.png" alt="user" class="w-5 h-5"> </a>
+    </div>
+
+  </div>
+
+</header>
+
+<!-- Navbar  -->
+<div class="bg-rose-500 text-white text-xs md:text-sm px-4 py-2 flex justify-center gap-6 py-3 text-sm md:text-base font-semibold flex-wrap">
+
+  <a href="index.html" class="hover:underline">HOME</a>
+  <a href="categories.html" class="hover:underline">CATEGORIES</a>
+  <a href="bestseller.html" class="hover:underline">BEST SELLER</a>
+  <a href="blog.html" class="hover:underline">BLOG</a>
+
+</div>
+
+<!-- banner -->
+
+<section 
+  class="relative bg-cover bg-center h-[400px] flex items-center justify-center text-center" style="background-image: url('./assets/images/reg-header\ image.png');">>
+  <!-- Content -->
+    <div class="relative z-10 text-black px-4">
+        <h2 class="text-3xl md:text-5xl font-bold">Wholesale Toys & Top Brands <br> At One Stop</h2>
+        <h2 class="mt-3 text-3xl md:text-5xl font-bold">KIDS LOVE FOR LESS!</h2>
+        <p class="mt-3 text-lg md:text-xl">100s of products from the Tamilnadu’s leading kids brands at up to <br> 80% off regular retail prices!</p>
+        <a href="categories.html.html" >
+        <button class="mt-5 bg-violet-700 px-6 py-2 rounded-full text-lg text-white font-bold ">
+         VIEW MORE
+        </button></a>
+     </div>
+
+</section>
+
+
+<!--heading content-->
+
+<section class="py-10 px-4 md:px-10 lg:px-20">
+    
+    <!-- Heading with Border & Icon -->
+    <div class="flex items-center justify-center mb-8">
+        <div class="flex items-center gap-3 border-2 border-rose-600 px-6 py-3 rounded-2xl bg-white shadow-md">
+        
+            <!-- Icon Image -->
+            
+            <img src="./assets/images/star icon.png" alt="star" class="w-5 h-5">  
+            
+            <!-- Heading -->
+            <h2 class="text-lg md:text-2xl  text-rose-600">
+            NEW! NOW ORDER DIRECT FROM OUR WAREHOUSE AT WHOLESALE PRICES
+            </h2>
+
+      </div>
+    </div>
+
+
+  </section>
+
+<!-- Sub Heading -->
+<section class="py-8 px-4 sm:px-6 md:px-12 lg:px-20">
+
+    <!-- Heading with Lines -->
+    <div class="flex items-center justify-center gap-3 mb-6">
+      
+        <!-- Left Line -->
+        <div class="hidden sm:block flex-1 h-[2px] bg-pink-500"></div>
+
+        <!-- Heading Box -->
+        <div class="flex items-center gap-2 border-2 border-rose-600 px-4 sm:px-6 py-2 rounded-full bg-white shadow-md">
+            <h2 class="text-base sm:text-lg md:text-2xl font-semibold text-rose-600">
+            OUR CATEGORIES
+            </h2>
+        </div>
+
+        <!-- Right Line -->
+        <div class="hidden sm:block flex-1 h-[2px] bg-pink-500"></div>
+
+    </div>
+
+</section>
+
+<!--card section-->
+
+
+<section class="py-10 sm:py-12 lg:py-16 px-4 sm:px-6 lg:px-12 max-w-7xl mx-auto">
+
+  <!-- Heading -->
+ 
+  <!-- Cards 1-->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+    
+    <!-- Card -->
+    <div class="bg-white rounded-2xl shadow-md p-4 sm:p-5 text-center hover:shadow-xl transition duration-300">
+      <img src="./assets/images/educational toys.png" class="w-full h-70 sm:h-40 lg:h-44 object-cover rounded-lg">
+      <h3 class="mt-3 sm:mt-4 text-base sm:text-lg font-semibold">
+       EDUCATIONAL TOYS
+      </h3>
+    </div>
+
+    <!-- Card 2-->
+    <div class="bg-white rounded-2xl shadow-md p-4 sm:p-5 text-center hover:shadow-xl transition duration-300">
+      <img src="./assets/images/seasonal toys.png" class="w-full h-36 sm:h-40 lg:h-44 object-cover rounded-lg">
+      <h3 class="mt-3 sm:mt-4 text-base sm:text-lg font-semibold">
+        SEASONAL TOYS
+      </h3>
+    </div>
+
+    <!-- Card 3-->
+    <div class="bg-white rounded-2xl shadow-md p-4 sm:p-5 text-center hover:shadow-xl transition duration-300">
+      <img src="./assets/images/wooden toys.png" class="w-full h-36 sm:h-40 lg:h-44 object-cover rounded-lg">
+      <h3 class="mt-3 sm:mt-4 text-base sm:text-lg font-semibold">
+        WOODEN TOYS
+      </h3>
+    </div>
+
+    <!-- Card 4-->
+    <div class="bg-white rounded-2xl shadow-md p-4 sm:p-5 text-center hover:shadow-xl transition duration-300">
+      <img src="./assets/images/mystery box.png" class="w-full h-36 sm:h-40 lg:h-44 object-cover rounded-lg">
+      <h3 class="mt-3 sm:mt-4 text-base sm:text-lg font-semibold">
+        MYSTERY BOXES
+      </h3>
+    </div>
+
+  </div>
+
+  <!-- Button -->
+  <div class="mt-8 sm:mt-10 text-center">
+    <a href="categories.html" class="inline-block bg-white border-2  border-rose-600 text-rose-600 font-bold text-sm sm:text-base px-5 sm:px-6 py-2.5 sm:py-3 rounded-lg  ">
+      VIEW ALL
+    </a>
+  </div>
+</section>
+
+<!-- New Arrivals-->
+
+<section class="max-w-10xl mx-20">
+  <div class="flex flex-col lg:flex-row gap-6 items-center">
+    <!-- LEFT side -->
+    <div class="w-full lg:w-1/4 relative rounded-2xl overflow-hidden">
+        <a href="newarrivals.html">
+        <img src="./assets/images/reg-new arrival image.png" class="w-50 h-[300px] object-cover" />
+        </a>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="w-full lg:w-3/4 flex items-center gap-8 overflow-x-auto pb-2">
+      <!-- RIGHT ARROW -->
+      <div class="hidden lg:flex items-center justify-center">
+        <button class="w-10 h-10 bg-rose-500 text-white rounded-full flex items-center justify-center">
+          <
+        </button>
+      </div>
+
+    <!-- CARD -->
+      <div class="min-w-[220px] bg-white rounded-xl p-3 border border-pink-300 shadow-sm">
+        <img src="./assets/images/reg new arrivals 1.png" class="w-full h-40 object-cover rounded-lg">
+          
+          <h3 class="mt-3 font-semibold text-center">Coloring Books</h3>
+          <p class="text-sm text-center mt-1">
+            <span class="line-through text-gray-600">MRP: ₹1520</span>
+            <span class="font-bold ml-2">NOW ₹1200</span>
+          </p>
+
+          <button class="mt-3 w-full bg-rose-500 text-white py-2 rounded-full ">
+            ADD TO BASKET
+          </button>
+      </div>
+
+        <!-- CARD -->
+        <div class="min-w-[220px] bg-white rounded-xl p-3 border border-pink-300 shadow-sm">
+          <img src="./assets/images/reg new arrivals 2.png" class="w-full h-40 object-cover rounded-lg">
+          
+          <h3 class="mt-3 font-semibold text-center">Mini Space Slime</h3>
+          <p class="text-sm text-center mt-1">
+            <span class="line-through text-gray-600">MRP: ₹580</span>
+            <span class="font-bold ml-2">NOW ₹320</span>
+          </p>
+
+          <button class="mt-3 w-full bg-rose-500 text-white py-2 rounded-full ">
+            ADD TO BASKET
+          </button>
+      </div>
+          
+          
+
+        <!-- CARD -->
+        <div class="min-w-[220px] bg-white rounded-xl p-3 border border-pink-300 shadow-sm">
+          <img src="./assets/images/reg new arrivals 3.png" class="w-full h-40 object-cover rounded-lg">
+          <h3 class="mt-3 font-semibold text-center">Squishy Balls</h3>
+          <p class="text-sm text-center mt-1">
+            <span class="line-through text-gray-600">MRP: ₹1520</span>
+            <span class="font-bold ml-2">NOW ₹1200</span>
+          </p>
+
+          <button class="mt-3 w-full bg-rose-500 text-white py-2 rounded-full ">
+            ADD TO BASKET
+          </button>
+        </div>
+
+        <!-- RIGHT ARROW -->
+        <div class="hidden lg:flex items-center justify-center">
+          <button class="w-10 h-10 bg-rose-500 text-white rounded-full flex items-center justify-center">
+            >
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!--Best Seller -->
+<!-- New Arrivals-->
+
+<section class="max-w-10xl mx-20">
+  <div class="flex flex-col lg:flex-row gap-6 items-center">
+    <!-- LEFT side -->
+    <div class="w-full lg:w-1/4 relative rounded-2xl overflow-hidden">
+        <a href="newarrivals.html">
+        <img src="./assets/images/reg-new arrival image.png" class="w-50 h-[300px] object-cover" />
+        </a>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="w-full lg:w-3/4 flex items-center gap-8 overflow-x-auto pb-2">
+      <!-- RIGHT ARROW -->
+      <div class="hidden lg:flex items-center justify-center">
+        <button class="w-10 h-10 bg-rose-500 text-white rounded-full flex items-center justify-center">
+          <
+        </button>
+      </div>
+
+    <!-- CARD -->
+      <div class="min-w-[220px] bg-white rounded-xl p-3 border border-pink-300 shadow-sm">
+        <img src="./assets/images/reg new arrivals 1.png" class="w-full h-40 object-cover rounded-lg">
+          
+          <h3 class="mt-3 font-semibold text-center">Coloring Books</h3>
+          <p class="text-sm text-center mt-1">
+            <span class="line-through text-gray-600">MRP: ₹1520</span>
+            <span class="font-bold ml-2">NOW ₹1200</span>
+          </p>
+
+          <button class="mt-3 w-full bg-rose-500 text-white py-2 rounded-full ">
+            ADD TO BASKET
+          </button>
+      </div>
+
+        <!-- CARD -->
+        <div class="min-w-[220px] bg-white rounded-xl p-3 border border-pink-300 shadow-sm">
+          <img src="./assets/images/reg new arrivals 2.png" class="w-full h-40 object-cover rounded-lg">
+          
+          <h3 class="mt-3 font-semibold text-center">Mini Space Slime</h3>
+          <p class="text-sm text-center mt-1">
+            <span class="line-through text-gray-600">MRP: ₹580</span>
+            <span class="font-bold ml-2">NOW ₹320</span>
+          </p>
+
+          <button class="mt-3 w-full bg-rose-500 text-white py-2 rounded-full ">
+            ADD TO BASKET
+          </button>
+      </div>
+          
+          
+
+        <!-- CARD -->
+        <div class="min-w-[220px] bg-white rounded-xl p-3 border border-pink-300 shadow-sm">
+          <img src="./assets/images/reg new arrivals 3.png" class="w-full h-40 object-cover rounded-lg">
+          <h3 class="mt-3 font-semibold text-center">Squishy Balls</h3>
+          <p class="text-sm text-center mt-1">
+            <span class="line-through text-gray-600">MRP: ₹1520</span>
+            <span class="font-bold ml-2">NOW ₹1200</span>
+          </p>
+
+          <button class="mt-3 w-full bg-rose-500 text-white py-2 rounded-full ">
+            ADD TO BASKET
+          </button>
+        </div>
+
+        <!-- RIGHT ARROW -->
+        <div class="hidden lg:flex items-center justify-center">
+          <button class="w-10 h-10 bg-rose-500 text-white rounded-full flex items-center justify-center">
+            >
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+<!-- View All -->
+
+<section class="relative w-full h-[100px] sm:h-[300px] lg:h-[500px]">
+
+    <!-- Background Image -->
+    <img src="./assets/images/reg-fluffy image.png" class="w-full h-full object-cover">
+    
+    <!-- Overlay Image  -->
+    <img src="./assets/images/reg-blue background.png" class="absolute inset-0 w-full h-full object-cover" >
+       
+
+    <!-- Content -->
+    <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-4 z-10">
+
+        <h2 class="text-2xl sm:text-3xl lg:text-5xl font-bold">
+            <span class="block text-2xl text-white-200">THE COOLEST TOY STORE THAT HAS FLUFFY & </span>
+            <span class="block text-2xl text-white-200">SLUSHY TOYS IN THE CITY!</span>
+        </h2>
+
+        <p class="mt-3 text-sm sm:text-base lg:text-lg">
+        Grab yours until it goes out of stock
+        </p>
+
+        <button class="mt-3 bg-white text-black font-bold rounded-full  w-35 cursor-default">
+         VIEW ALL
+        </button>
+
+    </div>
+
+</section>
+
+<!--- Icons content -->
+<section class="mx-4 py-10 px-4 sm:px-6 lg:px-12 bg-white-100">
+
+    <div class="max-w-5xl mx-auto">
+
+        <div class="bg-pink-200 text-white rounded-2xl p-6 md:p-10">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Item 1 -->
+                <div class="flex flex-col items-center">
+                    <img src="./assets/images/delivery icon.png" class="w-13 h-12 mx-auto mb-3">
+                    <h3 class="font-bold text-lg text-rose-600">DELIVERY</h3>                   
+                    <span class="block text-sm text-black font-bold mt-1">Delivered within </span>
+                    <span class="block text-sm text-black font-bold mt-1">2 to 3 days </span>
+                </div>
+            
+
+            <!-- Item 2 -->
+                <div class="flex flex-col items-center">
+                    <img src="./assets/images/payment icon.png" class="w-13 h-12 mx-auto mb-3">
+                    <h3 class="font-bold text-lg text-rose-600">PAYMENT</h3>                    
+                    <span class="block text-sm text-black font-bold mt-1">Secured </span>
+                    <span class="block text-sm text-black font-bold mt-1">payment </span>
+                </div>
+            
+
+            <!-- Item 3 -->
+                <div class="flex flex-col items-center">
+                    <img src="./assets/images/contact icon.png" class="w-13 h-12 mx-auto mb-3">
+                    <h3 class="font-bold text-lg text-rose-600">CONTACT </h3>
+                    <p class="text-sm text-black font-bold mt-1">90000 91245</p>
+                    <p class="text-sm text-black font-bold mt-1">91427 84571</p>
+                </div>
+      
+
+            <!-- Item 4 -->
+                <div class="flex flex-col items-center">
+                    <img src="./assets/images/location icon.png" class="w-13 h-12 mx-auto mb-3">
+                    <h3 class="font-bold text-lg text-rose-600">LOCATION </h3>
+                    <span class="block text-sm text-black font-bold mt-1">Salem,</span>
+                    <span class="block text-sm text-black font-bold mt-1">Tamilnadu</span>
+                </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Sub Heading -->
+<section class="py- px-4 sm:px-6 md:px-12 lg:px-20">
+
+    <!-- Heading with Lines -->
+    <div class="flex items-center justify-center gap-3 mb-6">
+      
+        <!-- Left Line -->
+        <div class="hidden sm:block flex-1 h-[2px] bg-pink-500"></div>
+
+        <!-- Heading Box -->
+        <div class="flex items-center gap-2 border-2 border-rose-600 px-4 sm:px-6 py-2 rounded-full bg-white shadow-md">
+            <h2 class="text-base sm:text-lg md:text-2xl font-semibold text-rose-600">
+           POPULAR Brands
+            </h2>
+        </div>
+
+        <!-- Right Line -->
+        <div class="hidden sm:block flex-1 h-[2px] bg-pink-500"></div>
+
+    </div>
+
+    
+
+  <!-- ICON CONTAINER -->
+  <div class="flex flex-wrap justify-center gap-6 w-full py-10 px-4">
+
+    <!-- ICON -->
+    <div class="w-[18%] min-w-[100px] flex justify-center items-center p-6 bg-white ">
+      <img src="./assets/images/melissa logo.png" alt="">
+    </div>
+
+    <div class="w-[18%] min-w-[100px] flex justify-center items-center p-6 bg-white">
+      <img src="./assets/images/lego logo.png" alt="">
+    </div>
+
+    <div class="w-[18%] min-w-[100px] flex justify-center items-center p-6 bg-white">
+      <img src="./assets/images/nerf logo.png" alt="">
+    </div>
+
+    <div class="w-[18%] min-w-[100px] flex justify-center items-center p-6 bg-white">
+      <img src="./assets/images/hasbro logo.png" alt="">
+    </div>
+
+    <div class="w-[18%] min-w-[100px] flex justify-center items-center p-6 bg-white">
+      <img src="./assets/images/barbie logo.png" alt="">
+    </div>
+
+    <div class="w-[18%] min-w-[100px] flex justify-center items-center p-6 bg-white">
+      <img src="./assets/images/hot wheels logo.png" alt="">
+    </div>
+
+    <div class="w-[18%] min-w-[100px] flex justify-center items-center p-6 bg-white">
+      <img src="./assets/images/playmobil logo.png" alt="">
+    </div>
+    
+    <div class="w-[18%] min-w-[100px] flex justify-center items-center p-6 bg-white">
+      <img src="./assets/images/fisher logo.png" alt="">
+    </div>
+    
+  </div>
+
+</section>
+
+<!-- Footer -->
+
+<div class="bg-rose-600 text-white w-full mt-10 text-xs md:text-sm px-4 py-2 mr-5 flex justify-center gap-6  text-sm md:text-base flex-wrap">
+
+    <!-- Inner Content -->
+    <div class="max-w-5xl mx-10 px-4 sm:px-6 lg:px-12 py-10">
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Column 1 -->
+
+        <div class="text-center sm:text-left mx-10">
+          <img src="./assets/images/logo.png" alt="Kplush Logo" class="h-25 w-20">
+          <p class="text-white-400 text-md ">
+           We are a leading toy store<br> brings exciting goods <br>  all over the country.
+          </p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="text-center sm:text-left  mx-16">
+          <h2 class="text-lg font-semibold mb-4">NAVIGATE </h2>
+          <ul class="space-y-2 text-white text-md">
+            <li><a href="policy.html" class="hover:text-white">Privacy Policy</a></li>
+            <li><a href="terms.html" class="hover:text-white">Terms & Conditions</a></li>
+            <li><a href="order.html" class="hover:text-white">How to Order</a></li>
+            <li><a href="about.html" class="hover:text-white">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="text-center sm:text-left mx-16 ">
+          <h2 class="text-lg font-semibold mb-4">K-STUFFS</h2>
+          <p class="text-white text-md ">Reg : T2154875GST154</p>
+          <p class="text-white text-md">TIN : 120122457845</p>
+          <p class="text-white text-md">Phone : +919000091010</p>
+          <p class="text-white text-md whitespace-nowrap">Email : kstuffs@gmail.com </p>
+        </div>
+
+      </div>
+
+    <!-- Divider -->
+    <div class=" mt-8 pt-4 flex justify-center text-white text-lg">
+      <img src="./assets/images/social media links.png" alt="Kplush Logo" class="h-25 w-33" >
+      
+    </div>
+
+    <div class=" mt-4 pt-4  text-center text-white text-lg">
+      Copyrights 2022 © Kids Stuff Limited 
+    </div>
+
+  </div>
+
+</footer>
+</html>
+
+
+
+
+  
+  
+
+
+
+
+
+
+
+
